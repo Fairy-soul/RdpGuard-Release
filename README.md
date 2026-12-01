@@ -3,7 +3,7 @@
 > 一款给 Windows 远程桌面（RDP）用的**免费、离线、绿色**安全守护工具。
 > 它盯着谁在尝试登录你的电脑，发现可疑 IP 就自动拉黑、断开会话，还能发通知提醒你。
 
-**一键下载**：[RdpGuard.exe（单文件版，约 148 MB）](https://media.githubusercontent.com/media/Fairy-soul/RdpGuard-Release/main/RdpGuard.exe) · [ip2region.db（IP 归属地库，约 11 MB）](https://media.githubusercontent.com/media/Fairy-soul/RdpGuard-Release/main/ip2region.db)
+**一键下载**：[RdpGuard.exe（单文件版，约 148 MB）](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/RdpGuard.exe) · [ip2region.db（IP 归属地库，约 11 MB）](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/ip2region.db)
 
 > 两个文件放在同一个文件夹里即可使用。**无需安装、无需数据库、无需联网**。
 

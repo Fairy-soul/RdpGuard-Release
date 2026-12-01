@@ -86,15 +86,12 @@ A：程序内「设置 → 管理密码 → 取消管理密码」；若忘记密
 
 ---
 
-## 三个版本怎么选
+## 两个版本怎么选
 
-本项目提供三种构建形态（源码仓库内含全部版本）：
-
-| 版本 | 文件数 | 体积 | 说明 |
+| 版本 | 下载 | 体积 | 说明 |
 | --- | --- | --- | --- |
-| **单文件版**（本仓库提供） | 2 | ~159 MB | 拷过去就能用，零安装 |
-| 自包含版 | 254 | ~165 MB | 传统绿色包，含完整运行时 |
-| 依赖运行时版 | 17 | ~19 MB | 体积最小，但目标机需装 .NET 8 Desktop Runtime |
+| **单文件版**（推荐） | [下载 zip](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/RdpGuard-singlefile.zip) | ~66 MB | 零安装，拷过去就能用；自带 .NET 运行时 |
+| **依赖运行时版** | [下载 zip](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/RdpGuard-frameworkdependent-singlefile.zip) | ~11 MB | 体积小巧，需目标机装 .NET 8 或更高版本；支持跨大版本 |
 
 ---
 

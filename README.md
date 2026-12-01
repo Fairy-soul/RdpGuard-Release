@@ -3,9 +3,9 @@
 > 一款给 Windows 远程桌面（RDP）用的**免费、离线、绿色**安全守护工具。
 > 它盯着谁在尝试登录你的电脑，发现可疑 IP 就自动拉黑、断开会话，还能发通知提醒你。
 
-**一键下载**：[RdpGuard.exe（单文件版，约 148 MB）](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/RdpGuard.exe) · [ip2region.db（IP 归属地库，约 11 MB）](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/ip2region.db)
+**一键下载**：[RdpGuard 单文件版.zip（66 MB，解压即用）](https://github.com/Fairy-soul/RdpGuard-Release/releases/download/v1.0.0/RdpGuard-singlefile.zip)
 
-> 两个文件放在同一个文件夹里即可使用。**无需安装、无需数据库、无需联网**。
+> 压缩包内含 `RdpGuard.exe` + `ip2region.db`，解压到同一文件夹即可使用。**无需安装、无需数据库、无需联网**。
 
 ---
 
@@ -40,7 +40,7 @@
 
 ### 1. 下载与运行
 
-1. 点击上面的两个下载链接，把 `RdpGuard.exe` 和 `ip2region.db` **放进同一个文件夹**；
+1. 点击上面的下载链接，把 zip **解压到一个文件夹**（内含 `RdpGuard.exe` 和 `ip2region.db`）；
 2. 右键 `RdpGuard.exe` → **以管理员身份运行**（写防火墙规则需要管理员权限）；
 3. 首次启动会进入密码设置向导，按提示设置管理密码即可。
 
